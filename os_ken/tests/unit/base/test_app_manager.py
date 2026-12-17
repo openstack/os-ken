@@ -30,9 +30,8 @@ class _Exception(Exception):
     pass
 
 
-class TestEventLoopNative(unittest.TestCase):
+class TestEventLoop(unittest.TestCase):
 
-    @mock.patch.dict(os.environ, {"OSKEN_HUB_TYPE": "native"})
     def setUp(self):
         importlib.reload(os_ken.lib.hub)
         self.handled = []
