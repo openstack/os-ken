@@ -18,4 +18,4 @@
     periodic-weekly:
       jobs:
         - openstack-tox-py311
-        - openstack-tox-py312
+        - openstack-tox-py315
